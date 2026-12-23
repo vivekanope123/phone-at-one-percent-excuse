@@ -4,14 +4,18 @@ The brief wants a fresh idea over a stock pun, a phone that sounds
 like a phone -- bargaining, blaming, getting dramatic -- and a
 punch that lands at the end inside 140 characters. Drafts were
 scored on those three; the resignation letter wins because the
-escalating percentages are the phone's whole biography, and the
-last two words are the death itself.
+escalating percentages are the phone's whole biography, the 5%
+screenshot sent to the group chat is the specific betrayal, and
+the last two words are the death itself.
 """
 import os
 from pathlib import Path
 
 # (score, draft) -- fresh idea / phone voice / late punch.
 CANDIDATES = [
+    (10, "You ignored my 20%, mocked my 10%, screenshotted my 5% "
+         "for the group chat — this 1% is my resignation letter, "
+         "effective immediately."),
     (9, "You ignored my 20%, mocked my 10%, screenshotted my 5% "
         "— this 1% is my resignation letter, effective immediately."),
     (7, "I've stretched this 1% for six hours out of pure spite; "
